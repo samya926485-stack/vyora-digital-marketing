@@ -24,6 +24,9 @@ Primary: players aged 16–30, including school, college, academy and club crick
 
 ## Project files
 - [Campaign strategy](strategy/campaign-strategy.md)
+- [Audience research, personas and SWOT](strategy/audience-and-swot.md)
+- [Platform execution and SEO plan](strategy/platform-and-seo-plan.md)
+- [Launch checklist, risks and reporting template](strategy/launch-and-reporting-plan.md)
 - [Four-week content calendar](strategy/content-calendar.md)
 - [Ad copy and video script](strategy/ad-copy.md)
 - [Budget and KPIs](strategy/budget-and-kpis.md)
